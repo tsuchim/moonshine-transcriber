@@ -1,0 +1,6 @@
+moonshine-voice==0.0.51
+numpy==1.26.4
+pydub==0.25.1
+python-dotenv==1.2.1
+webrtcvad-wheels==2.0.14
+pytest==9.0.1
